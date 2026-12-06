@@ -21,7 +21,7 @@ Python · pandas · scikit-learn → [predictive-downtime-imm](https://github.co
 ### More
 - **CaseForge**: case-interview assessment with adaptive case selection and a recruiter dashboard ([live demo](https://gzviolet21.github.io/caseforge/))
 - **SpecFlow**: Production↔QA document-control flow rebuilt from an internal manufacturing tool ([live demo](https://gzviolet21.github.io/specflow-demo/))
-- **Aptly**: psychometric test-prep SaaS with percentile scoring and a paid tier ([case study](https://gzviolet21.github.io/projects/aptly/))
+- **Aptly**: psychometric test-prep SaaS with percentile scoring and a paid tier ([live demo](https://aptly-600852558382.asia-southeast1.run.app/) · [case study](https://gzviolet21.github.io/projects/aptly/))
 - **Alumni LinkedIn Sync**: keeps an alumni sheet current from official search APIs, no scraping by default, with confidence gates and human review ([repo](https://github.com/gzviolet21/alumni-linkedin-sync))
 
 ## Selected impact
